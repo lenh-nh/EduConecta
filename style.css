@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Nunito', sans-serif;
+    background: linear-gradient(135deg, #fde2ff, #e0f7fa);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #555;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.logo {
+    font-size: 4rem;
+}
+
+h1 {
+    margin: 10px 0 0;
+    color: #7b5cff;
+}
+
+header p {
+    margin: 5px 0 20px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    width: 90%;
+    max-width: 420px;
+    padding: 25px;
+    border-radius: 30px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+/* RACHA */
+.racha {
+    font-size: 1.3rem;
+    font-weight: 900;
+    color: #ff9f1c;
+}
+
+/* BOTONES */
+button {
+    width: 100%;
+    margin: 6px 0;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #a18cd1, #fbc2eb);
+    color: white;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button:hover {
+    transform: scale(1.03);
+}
+
+/* EMOJI */
+.emoji {
+    font-size: 3rem;
+}
+
+/* FEEDBACK */
+.feedback {
+    margin-top: 10px;
+    font-weight: 700;
+}
+
+/* FOOTER */
+footer {
+    margin: 20px;
+    font-size: 0.9rem;
+    color: #777;
+}
